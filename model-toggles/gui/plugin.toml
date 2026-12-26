@@ -1,0 +1,11 @@
+#:schema ../node_modules/@opencode/plugin/gui-experimental/plugin.schema.json
+id = "model-toggles"
+name = "Model Toggles"
+version = "1.0.0"
+contract = "1.22"
+entry = "init.ts"
+description = "Enable or disable OpenCode providers and models"
+capabilities = ["server-rpc"]
+
+[[stores]]
+name = "lang"

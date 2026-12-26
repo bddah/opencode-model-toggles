@@ -1,0 +1,22 @@
+{
+  "name": "model-toggles",
+  "version": "1.0.0",
+  "description": "Enable or disable OpenCode providers and models",
+  "type": "module",
+  "exports": {
+    ".": "./index.ts",
+    "./rpc": "./rpc.ts",
+    "./gui-experimental": "./gui/plugin.toml"
+  },
+  "files": [
+    "index.ts",
+    "rpc.ts",
+    "state.ts",
+    "gui"
+  ],
+  "devDependencies": {
+    "@opencode/plugin": "^2.6.7",
+    "@types/node": "^24.0.0",
+    "typescript": "^5.9.0"
+  }
+}
