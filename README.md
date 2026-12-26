@@ -1,5 +1,8 @@
 # opencode-model-toggles
 
+> [!WARNING]
+> **Deprecated:** this repository is superseded by [opencode-model-hub](https://github.com/bddah/opencode-model-hub), which combines provider and model toggles with TeamoRouter monitoring, the Pareto frontier panel and model analysis in one plugin. This repository is kept for history and is no longer maintained.
+
 **English** | [Русский](README.ru.md)
 
 OpenCode V2 plugin for editing the list of available models: turn whole providers or individual models on and off, from a GUI panel, agent tools or RPC.
